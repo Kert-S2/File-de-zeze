@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Restaurante Filé do Zezé | Carnes grelhadas e culinária nordestina em Maceió</title>
+<meta name="description" content="Quase 40 anos de tradição em Maceió. Carnes grelhadas, frutos do mar e pratos regionais a duas quadras da praia, na Jatiúca.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topo" id="topo">
+  <div class="wrap topo-in">
+    <a href="#inicio" class="marca">Filé do Zezé</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Abrir menu">☰</button>
+    <nav id="nav" class="nav" aria-label="Principal">
+      <a href="#sobre">Sobre / Tradição</a>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#estrutura">Estrutura e Serviços</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#contato">Localização e Contato</a>
+      <span class="nav-acoes">
+        <a class="icone" href="https://instagram.com/filedozezejatiuca" target="_blank" rel="noopener">Instagram</a>
+        <a class="icone" href="tel:+558233134004">Ligar</a>
+        <a class="btn btn-zap" data-zap href="#" target="_blank" rel="noopener">WhatsApp</a>
+      </span>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="hero">
+    <div class="wrap hero-in">
+      <p class="selo">Maceió · desde quase quatro décadas</p>
+      <h1>Restaurante Filé do Zezé</h1>
+      <p class="lead">Carnes grelhadas, frutos do mar e a cozinha nordestina de Alagoas, a duas quadras da praia da Jatiúca.</p>
+      <div class="hero-bts">
+        <a class="btn" href="#cardapio">Ver cardápio</a>
+        <a class="btn btn-zap" data-zap href="#" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+      </div>
+      <p class="aberto" id="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section id="sobre" class="sec">
+    <div class="wrap duas">
+      <div>
+        <h2>Quase 40 anos servindo Maceió</h2>
+        <p>O Filé do Zezé é um dos restaurantes mais tradicionais de Alagoas. Aqui, a carne vai à brasa e chega à mesa com acompanhamentos variados, ao lado de pratos regionais como carne de sol, escondidinhos e arrumadinhos.</p>
+        <p>O ambiente é climatizado, colorido e acolhedor, a duas quadras da praia, na Jatiúca. Há também uma unidade em Riacho Doce.</p>
+        <p class="preco">Média por pessoa: <strong>R$ 60 – R$ 120</strong></p>
+      </div>
+      <div class="foto" role="img" aria-label="Espaço para foto do restaurante">
+        <!-- Troque por: <img src="img/restaurante.jpg" alt="Salão do Filé do Zezé"> -->
+        <span>Foto do salão</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="cardapio" class="sec sec-escura">
+    <div class="wrap">
+      <h2>Cardápio</h2>
+      <p class="sub">Valores de referência, sujeitos a alteração. Confirme no pedido.</p>
+      <div class="filtros" role="group" aria-label="Filtrar por categoria" id="filtros"></div>
+      <div class="grade" id="grade" aria-live="polite"></div>
+      <div class="hero-bts">
+        <a class="btn" href="https://anota.ai" target="_blank" rel="noopener" id="link-anota">Cardápio completo e delivery</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="estrutura" class="sec">
+    <div class="wrap">
+      <h2>Estrutura e serviços</h2>
+      <ul class="servicos">
+        <li><h3>Happy hour</h3><p>Petiscos e ótimos coquetéis para o fim de tarde.</p></li>
+        <li><h3>Eventos e grupos</h3><p>Espaço privativo para confraternizações e grandes grupos.</p></li>
+        <li><h3>Espaço Kids</h3><p>Área ampla para as crianças, pensada para famílias.</p></li>
+        <li><h3>Música ao vivo</h3><p>De sexta a domingo. Consulte a programação no Instagram.</p></li>
+        <li><h3>Delivery</h3><p>Peça em casa pelo Anota AI ou pelo WhatsApp.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="avaliacoes" class="sec sec-clara">
+    <div class="wrap">
+      <h2>O que dizem os clientes</h2>
+      <ul class="notas">
+        <li><strong>4,4</strong> Google<br><small>+3.647 avaliações</small></li>
+        <li><strong>4,4</strong> Tripadvisor<br><small>521 avaliações</small></li>
+        <li><strong>4,3/5</strong> Facebook<br><small>762 votos</small></li>
+      </ul>
+      <div class="depo">
+        <blockquote><p>Tem diversas opções no cardápio como carnes, peixes, camarão e pizza.</p><cite>Kelly Fmiranda</cite></blockquote>
+        <blockquote><p>Comida variada e deliciosa, funcionários atenciosos e bom preço. Boa localização.</p><cite>Lindomar Alves</cite></blockquote>
+        <blockquote><p>Lugar bonito, espaço com estrutura para famílias com crianças e grandes grupos.</p><cite>Eli</cite></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato" class="sec">
+    <div class="wrap duas">
+      <div>
+        <h2>Localização e contato</h2>
+        <address>
+          R. Industrial Climério Sarmento, 15<br>Jatiúca, Maceió - AL, CEP 57036-590
+        </address>
+        <p><strong>Horário:</strong> quarta a segunda, das 11h às 00h.<br><small>Confirme antes de ir: os horários podem variar em feriados.</small></p>
+        <p><strong>Telefone:</strong> <a href="tel:+558233134004">(82) 3313-4004</a></p>
+        <div class="hero-bts">
+          <a class="btn btn-zap" data-zap href="#" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn" href="tel:+558233134004">Ligar agora</a>
+          <a class="btn btn-ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=R.+Industrial+Climério+Sarmento,+15,+Jatiúca,+Maceió+-+AL">Como chegar</a>
+        </div>
+        <p class="redes">
+          <a href="https://instagram.com/filedozezejatiuca" target="_blank" rel="noopener">@filedozezejatiuca</a>
+          <a href="https://instagram.com/filedozezeoficial" target="_blank" rel="noopener">@filedozezeoficial</a>
+          <a href="https://www.tiktok.com/search?q=file%20do%20zeze%20maceio" target="_blank" rel="noopener">TikTok</a>
+        </p>
+      </div>
+      <iframe class="mapa" title="Mapa do Restaurante Filé do Zezé" loading="lazy"
+        src="https://www.google.com/maps?q=R.+Industrial+Climério+Sarmento,+15,+Jatiúca,+Maceió+-+AL&output=embed"></iframe>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape"><div class="wrap">© <span id="ano"></span> Restaurante Filé do Zezé · Maceió, Alagoas</div></footer>
+<script src="script.js"></script>
+</body>
+</html>
